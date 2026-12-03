@@ -1,5 +1,4 @@
 //ŠAJĀ FAILĀ LIELĀKO DAĻU SPĒJU IZDARĪT PATI, TAČU DAŽVIET KONSULLTĒJOS AR AI (TAS IR KODĀ NORĀDĪTS)
-
 //iekļauj kripto.h failu
 #include "kripto.h"
 
@@ -32,7 +31,7 @@ int hexSymbolValue(char c) {
     string hexSymbols = "0123456789abcdef";
     //cikls, kas iet cauri visiem simboliem
     for (int i = 0; i < 16; i++) {
-        //ja simbols ir atrasts, tad atrgiež tā vietu sarakstā (no -15)
+        //ja simbols ir atrasts, tad atrgiež tā vietu sarakstā (no 1-15)
         if (hexSymbols[i] == c)
             return i;
     }
