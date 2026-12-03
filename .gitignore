@@ -1,0 +1,6 @@
+crypto_app
+crypto_gui
+*.dSYM/
+*.enc
+*.dec
+text.txt
